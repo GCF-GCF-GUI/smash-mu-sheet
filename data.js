@@ -291,7 +291,13 @@ const data = {
   },
   cloud: createEmptyMatchup("Cloud", 5),
   corrin: createEmptyMatchup("Corrin", 6),
-  bayonetta: createEmptyMatchup("Bayonetta", 5),
+  bayonetta: {
+    ...createEmptyMatchup("Bayonetta", 5),
+    gimmicks: {
+      forMe: [],
+      againstMe: ["Do not forget she has Witch Time. You will die if you get too rushy in advantage."]
+    }
+  },
   inkling: createEmptyMatchup("Inkling", 6),
   ridley: createEmptyMatchup("Ridley", 7),
   simon: createEmptyMatchup("Simon", 6),
