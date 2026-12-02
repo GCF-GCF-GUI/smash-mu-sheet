@@ -186,7 +186,7 @@ const data = {
     ...createEmptyMatchup("Lucas", 2),
     winCondition: "Small mistakes cost a huge amount in this matchup. Lucas is hard to hit and gets reversals very easily. Avoid small mistakes whenever possible. I have to avoid small mistakes.",
     gimmicks: {
-      forMe: [],
+      forMe: ["If Lucas recovers with Up B, runoff Bair into the stage is a funny cheese: it will trade."],
       againstMe: [
         "Do not try to hit him. It feels like Lucas has no hurtbox: trying to hit him is not worth it. Do not force it.",
         "Basically everything Lucas does on the ground is safe on shield.",
