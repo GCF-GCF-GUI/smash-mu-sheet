@@ -184,7 +184,8 @@ const data = {
   },
   lucas: {
     ...createEmptyMatchup("Lucas", 2),
-    winCondition: "Small mistakes cost a huge amount in this matchup. Lucas is hard to hit and gets reversals very easily. Avoid small mistakes whenever possible. I have to avoid small mistakes.",
+    summary: "Pay very close attention to Lucas's blockstrings: how does he attack your shield? What does he do after a safe aerial? What does he do after a safe Down Tilt? Learn his habits and get used to these sequences. Prioritize jumping out of shield and empty hops, especially drifting backward to protect yourself. If he starts overextending, then you can punish. SURVIVE, SURVIVE, SURVIVE. Play carefully. Do not be afraid to switch Pokemon or recover high when he is ready to two-frame you. Without two-frames or edgeguards, Lucas can struggle to kill.",
+    winCondition: "SURVIVE, SURVIVE, SURVIVE and play carefully. With Squirtle, abuse Water Gun and your small hurtbox. With Ivysaur, abuse your disjoints, but make sure you have the space and time to use them. With Charizard, take advantage of air-dodge-happy opponents: punish hard and kill early. Do not be afraid to switch Pokemon or recover high when Lucas is ready to two-frame you. Without two-frames or edgeguards, he can struggle to kill. Small mistakes cost a huge amount in this matchup. Lucas is hard to hit and gets reversals very easily. Avoid small mistakes whenever possible. I have to avoid small mistakes.",
     gimmicks: {
       forMe: [
         "If Lucas recovers with Up B, runoff Bair into the stage is a funny cheese: it will trade.",
