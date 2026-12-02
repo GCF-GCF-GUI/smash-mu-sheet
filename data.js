@@ -293,6 +293,7 @@ const data = {
   corrin: createEmptyMatchup("Corrin", 6),
   bayonetta: {
     ...createEmptyMatchup("Bayonetta", 5),
+    stagePicks: "Always ban stages with platforms in the middle. Try to play on flat stages as much as possible.",
     gimmicks: {
       forMe: [],
       againstMe: ["Do not forget she has Witch Time. You will die if you get too rushy in advantage."]
