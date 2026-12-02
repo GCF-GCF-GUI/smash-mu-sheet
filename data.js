@@ -186,7 +186,10 @@ const data = {
     ...createEmptyMatchup("Lucas", 2),
     winCondition: "Small mistakes cost a huge amount in this matchup. Lucas is hard to hit and gets reversals very easily. Avoid small mistakes whenever possible. I have to avoid small mistakes.",
     gimmicks: {
-      forMe: ["If Lucas recovers with Up B, runoff Bair into the stage is a funny cheese: it will trade."],
+      forMe: [
+        "If Lucas recovers with Up B, runoff Bair into the stage is a funny cheese: it will trade.",
+        "Charizard is very strong in advantage against Lucas. Neutral B at the ledge is good, and running offstage, then double jumping back toward the stage with Nair is very good in general. Do not be afraid to use Charizard when you need to avoid dying: Lucas is light, so you can also blow him up very early."
+      ],
       againstMe: [
         "Do not try to hit him. It feels like Lucas has no hurtbox: trying to hit him is not worth it. Do not force it.",
         "Basically everything Lucas does on the ground is safe on shield.",
@@ -195,6 +198,11 @@ const data = {
         "Shielding against Lucas is rough because you rarely get punishes. Either wait long enough for him to do something unsafe, or punish mixups with gaps, such as going for grab.",
         "Lucas is small, so rising aerials and punish attempts in scrambles can often whiff. Be careful and read his movement: know where he is going, or he will be hard to hit."
       ]
+    },
+    charizard: {
+      neutral: "",
+      advantage: "Very strong advantage against Lucas. Neutral B at the ledge is good. Run offstage, then double jump back toward the stage with Nair: this is very good in general. Lucas is light, so you can blow him up very early.",
+      disadvantage: "Do not be afraid to use Charizard when you need to avoid dying: his strong advantage also lets you turn things around and kill Lucas very early."
     }
   },
   sonic: {
