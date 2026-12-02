@@ -190,7 +190,9 @@ const data = {
       againstMe: [
         "Do not try to hit him. It feels like Lucas has no hurtbox: trying to hit him is not worth it. Do not force it.",
         "Basically everything Lucas does on the ground is safe on shield.",
-        "Down Tilt specifically has the same shield safety as Squirtle's F-tilt, but is 3 frames faster. I can use Dair out of shield DRIFTING BACK to save myself from Down Tilt pressure on shield."
+        "Down Tilt specifically has the same shield safety as Squirtle's F-tilt, but is 3 frames faster. I can use Dair out of shield DRIFTING BACK to save myself from Down Tilt pressure on shield.",
+        "Down Tilt into grab is one of his options, but if I know it is coming, I can avoid it: there is a gap of a few frames, even on hit at early percents.",
+        "Shielding against Lucas is rough because you rarely get punishes. Either wait long enough for him to do something unsafe, or punish mixups with gaps, such as going for grab."
       ]
     }
   },
