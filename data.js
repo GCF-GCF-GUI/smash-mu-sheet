@@ -189,6 +189,7 @@ const data = {
     gimmicks: {
       forMe: [
         "If Lucas recovers with Up B, runoff Bair into the stage is a funny cheese: it will trade.",
+        "Lucas's double jump is floaty, so he will avoid spending it in disadvantage. Expect more air dodges and more swings out of disadvantage instead of double jumps.",
         "Charizard is very strong in advantage against Lucas. Neutral B at the ledge is good, and running offstage, then double jumping back toward the stage with Nair is very good in general. Do not be afraid to use Charizard when you need to avoid dying: Lucas is light, so you can also blow him up very early."
       ],
       againstMe: [
