@@ -333,7 +333,10 @@ const data = {
     stagePicks: "Ban Final Destination (FD), Kalos Pokemon League and Pokemon Stadium 2 (PS2). Leave Town and City open.",
     winCondition: "FIRST AND ABOVE EVERYTHING ELSE: WALK AND SHIELD WITH A RHYTHM AGAINST GUN. Take away his space and watch how he reacts under pressure. This is your top priority, especially with Squirtle. Two-framing Joker's recovery with Arsene is another win condition. Pay close attention and keep asking yourself: how is he avoiding my two-frames? Observe his choices and find the answer. Joker is very hard to hit, so it is also essential to identify how he avoids your attacks: dash back, jump, full hop, double jump, or something else. Watch what he actually does and work out how to catch it.",
     gimmicks: {
-      forMe: ["TOP PRIORITY, ABOVE EVERYTHING ELSE: walk and shield with a rhythm against Gun. Take away his space and watch how the bot gets stressed. Especially important with Squirtle."],
+      forMe: [
+        "TOP PRIORITY, ABOVE EVERYTHING ELSE: walk and shield with a rhythm against Gun. Take away his space and watch how the bot gets stressed. Especially important with Squirtle.",
+        "Try using neutral grab crouch to duck under Joker's Bair spam."
+      ],
       againstMe: [
         "Gun is broken. For some reason, it hits Squirtle's short hops.",
         "Joker can just spam double jump in disadvantage for free. Trying to hit him is very risky: his hurtbox seems to disappear and his jump is high. Expect repeated jumps as his escape option: jump, jump, jump, jump.",
