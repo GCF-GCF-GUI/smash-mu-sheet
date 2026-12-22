@@ -273,7 +273,13 @@ const data = {
   "mii-gunner": createEmptyMatchup("Mii Gunner", 3),
   "mii-swordfighter": createEmptyMatchup("Mii Swordfighter", 3),
   palutena: createEmptyMatchup("Palutena", 6),
-  "pac-man": createEmptyMatchup("Pac-Man", 4),
+  "pac-man": {
+    ...createEmptyMatchup("Pac-Man", 4),
+    gimmicks: {
+      forMe: [],
+      againstMe: ["If Pac-Man plays cringe and keeps hiding behind Hydrant, spam Ivysaur's Razor Leaf, especially if you are holding his fruit."]
+    }
+  },
   robin: createEmptyMatchup("Robin", 6),
   shulk: createEmptyMatchup("Shulk", 4),
   "bowser-jr": createEmptyMatchup("Bowser Jr", 7),
