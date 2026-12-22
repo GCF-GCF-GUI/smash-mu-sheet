@@ -409,12 +409,24 @@ const data = {
   },
   steve: {
     ...createEmptyMatchup("Steve", 6),
+    summary: "Kill Steve offstage or through Ivysaur setups. Force him to approach and get above you instead of chasing him. His character rewards standing still and mining, so your first objective is to interrupt mining and force him to press buttons. Break walls with Fair and repeatedly use Razor Leaf from a safe distance. Stay chill and repeat as often as necessary. Do not rush into his space or challenge his shield: attack your own space so he runs into your attacks when he approaches. If he repeatedly shields, mix in standing grab or pivot grab when appropriate. Razor Leaf beats Minecart and interrupts mining; Fair breaks blocks. Do not confuse patience with staying far away: use ambiguous midrange positioning to make him uncomfortable without committing to an attack.",
+    winCondition: "Kill Steve offstage or with Ivysaur setups by forcing him to come in and get above you. Break his walls and interrupt mining with Razor Leaf. Only once he stops mining and commits to an option do you punish his approach. Proximity is pressure: against good players, simply being close enough can interrupt mining and force defensive options. If he waits patiently in shield or in the corner, move a little closer without automatically attacking. Razor Leaf punishes mining; proximity punishes patience. Identify his responses, store the information and use it against him. With enough confidence, this proximity game can also be played with Squirtle, although it is much riskier.",
     gimmicks: {
-      forMe: [],
+      forMe: [
+        "Level 1 - Razor Leaf spam: it automatically beats weaker Steve players who do not know how to adapt.",
+        "Level 2 - Adaptation check: watch for mixed Minecart timings, dash into shield and roll in. IDENTIFY HIS RESPONSE, STORE THE INFORMATION AND USE IT AGAINST HIM. Once you know his habits, punishing his approaches should become easier.",
+        "Level 3 - Punish patience: if he patiently does nothing, such as Yuri sitting in shield in the corner, move a little closer. The goal is not to attack him: it is to be close enough to make him uncomfortable and force him to press buttons. Proximity alone can interrupt mining against good players. You can try this with Squirtle if confident, but it is much riskier."
+      ],
       againstMe: [
+        "Intimidation through Minecart threat: I tend to give Steve excessive space out of respect for Minecart, allowing him to comfortably mine, sit in shield or stay in the corner. Razor Leaf can stop mining from far away, but that distance does not disrupt his patience or comfort. Be brave with Ivysaur and play at midrange without overcommitting.",
         "After an offstage combo, Steve can overextend with Minecart or blocks to get more double jumps, and even use Elytra to gimp you. Be especially careful when you are behind in stocks: he can use this to go for a suicide kill.",
         "This character is Mickey Mouse and can kill whenever he wants. If you are above 70%, be very careful with roll-in spam."
       ]
+    },
+    ivysaur: {
+      neutral: "Be brave and maintain ambiguous midrange positioning. Interrupt mining and discourage approaches with Razor Leaf while staying close enough to punish Steve's initial dash with Down Tilt or grab. His responses include mixed Minecart timings, dash into shield and roll in: observe, save the information and adapt. Give yourself slightly more space when anticipating Minecart. Do not telegraph aggression by standing right in front of him or defensive play by retreating too far. Keep jump-back Razor Leaf, jump-forward Razor Leaf, standing Down Tilt, standing grab, pivot F-tilt and pivot grab available from the same general range. Break walls with Fair. Attack your own space rather than chasing his. If he remains patient in shield or in the corner, move slightly closer: proximity itself is pressure, and you do not have to attack to make him uncomfortable.",
+      advantage: "",
+      disadvantage: ""
     }
   },
   sephiroth: createEmptyMatchup("Sephiroth", 7),
